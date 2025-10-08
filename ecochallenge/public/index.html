@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoChallenge - Plastic-Free Tracker</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="logo-icon">🌱</span>
+                    <h1>EcoChallenge</h1>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#" class="nav-link active" data-page="home">Home</a></li>
+                        <li><a href="#" class="nav-link" data-page="challenges">Challenges</a></li>
+                        <li><a href="#" class="nav-link" data-page="dashboard">Dashboard</a></li>
+                        <li><a href="#" class="nav-link" data-page="statistics">Statistics</a></li>
+                        <li><a href="#" class="nav-link" data-page="knowledge">Knowledge</a></li>
+                        <li><a href="#" class="nav-link" data-page="community">Community</a></li>
+                    </ul>
+                </nav>
+                <div class="auth-buttons">
+                    <button class="btn btn-outline" id="loginBtn">Login</button>
+                    <button class="btn btn-primary" id="signupBtn">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Home Page -->
+    <section id="home" class="page active">
+        <div class="hero">
+            <div class="container">
+                <h2>Join the Plastic-Free Revolution</h2>
+                <p>Track your progress, reduce plastic waste, and make a positive impact on our planet. Start your journey to a plastic-free lifestyle today!</p>
+                <button class="btn btn-hero" id="joinChallengeBtn">Start Your Challenge</button>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="section">
+                <div class="section-title">
+                    <h2>Why Go Plastic-Free?</h2>
+                    <p>Plastic pollution is one of the most pressing environmental issues of our time. By reducing your plastic consumption, you can make a real difference.</p>
+                </div>
+                
+                <div class="stats-grid">
+                    <div class="statistic-card">
+                        <i class="fas fa-fish"></i>
+                        <h3>Marine Life Impact</h3>
+                        <p>Over 1 million marine animals are killed each year due to plastic debris in the ocean.</p>
+                        <div class="impact-number">1M+</div>
+                    </div>
+                    
+                    <div class="statistic-card">
+                        <i class="fas fa-recycle"></i>
+                        <h3>Recycling Reality</h3>
+                        <p>Only 9% of all plastic waste ever produced has been recycled.</p>
+                        <div class="impact-number">9%</div>
+                    </div>
+                    
+                    <div class="statistic-card">
+                        <i class="fas fa-wind"></i>
+                        <h3>Microplastics</h3>
+                        <p>Microplastics have been found in 90% of bottled water and 83% of tap water.</p>
+                        <div class="impact-number">90%</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Challenges Page -->
+    <section id="challenges" class="page">
+        <div class="container">
+            <div class="section">
+                <div class="section-title">
+                    <h2>Available Challenges</h2>
+                    <p>Choose from various plastic-free challenges tailored to different commitment levels</p>
+                </div>
+                <div class="challenges-grid">
+                    <!-- Challenge 1 -->
+                    <div class="challenge-card">
+                        <div class="challenge-image" style="background-image: url('https://images.unsplash.com/photo-1559056199-641a0ac8b55e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');"></div>
+                        <div class="challenge-content">
+                            <h3>7-Day Plastic-Free Beginner</h3>
+                            <p>Start small with this one-week challenge focusing on eliminating single-use plastics from your daily routine.</p>
+                            <div class="challenge-stats">
+                                <div class="stat">
+                                    <div class="stat-value">7</div>
+                                    <div class="stat-label">Days</div>
+                                </div>
+                                <div class="stat">
+                                    <div class="stat-value">Easy</div>
+                                    <div class="stat-label">Difficulty</div>
+                                </div>
+                                <div class="stat">
+                                    <div class="stat-value">2.4k</div>
+                                    <div class="stat-label">Participants</div>
+                                </div>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 65%;"></div>
+                            </div>
+                            <button class="btn btn-primary" style="width: 100%;">Join Challenge</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Challenge 2 -->
+                    <div class="challenge-card">
+                        <div class="challenge-image" style="background-image: url('https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');"></div>
+                        <div class="challenge-content">
+                            <h3>30-Day Plastic Detox</h3>
+                            <p>A month-long commitment to eliminate plastic from all aspects of your life. Perfect for those ready for a bigger change.</p>
+                            <div class="challenge-stats">
+                                <div class="stat">
+                                    <div class="stat-value">30</div>
+                                    <div class="stat-label">Days</div>
+                                </div>
+                                <div class="stat">
+                                    <div class="stat-value">Medium</div>
+                                    <div class="stat-label">Difficulty</div>
+                                </div>
+                                <div class="stat">
+                                    <div class="stat-value">1.7k</div>
+                                    <div class="stat-label">Participants</div>
+                                </div>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 40%;"></div>
+                            </div>
+                            <button class="btn btn-primary" style="width: 100%;">Join Challenge</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Challenge 3 -->
+                    <div class="challenge-card">
+                        <div class="challenge-image" style="background-image: url('https://images.unsplash.com/photo-1562077980-9fcdc897c75e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');"></div>
+                        <div class="challenge-content">
+                            <h3>Zero-Waste Kitchen</h3>
+                            <p>Focus on eliminating plastic from your kitchen. Learn sustainable alternatives for food storage, cleaning, and more.</p>
+                            <div class="challenge-stats">
+                                <div class="stat">
+                                    <div class="stat-value">21</div>
+                                    <div class="stat-label">Days</div>
+                                </div>
+                                <div class="stat">
+                                    <div class="stat-value">Medium</div>
+                                    <div class="stat-label">Difficulty</div>
+                                </div>
+                                <div class="stat">
+                                    <div class="stat-value">892</div>
+                                    <div class="stat-label">Participants</div>
+                                </div>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 75%;"></div>
+                            </div>
+                            <button class="btn btn-primary" style="width: 100%;">Join Challenge</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Page -->
+    <section id="dashboard" class="page">
+        <div class="container">
+            <div class="section">
+                <div class="section-title">
+                    <h2>Your Progress Dashboard</h2>
+                    <p>Track your plastic-free journey and see the positive impact you're making</p>
+                </div>
+                
+                <div class="dashboard">
+                    <div class="dashboard-header">
+                        <div class="dashboard-title">
+                            <h2>My Active Challenges</h2>
+                        </div>
+                        <button class="btn btn-primary">Start New Challenge</button>
+                    </div>
+                    
+                    <div class="dashboard-stats">
+                        <div class="stat-card">
+                            <div class="value">12</div>
+                            <div class="label">Plastic-Free Days</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="value">47</div>
+                            <div class="label">Items Saved</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="value">3.2kg</div>
+                            <div class="label">Plastic Avoided</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="value">85%</div>
+                            <div class="label">Challenge Complete</div>
+                        </div>
+                    </div>
+                    
+                    <div class="challenge-list">
+                        <div class="challenge-item">
+                            <div class="challenge-info">
+                                <h4>30-Day Plastic Detox</h4>
+                                <p>Started 12 days ago • Ends in 18 days</p>
+                            </div>
+                            <div class="challenge-actions">
+                                <button class="btn btn-outline">View Details</button>
+                                <button class="btn btn-primary">Log Progress</button>
+                            </div>
+                        </div>
+                        
+                        <div class="challenge-item">
+                            <div class="challenge-info">
+                                <h4>Zero-Waste Kitchen</h4>
+                                <p>Completed 5 days ago • 21/21 days</p>
+                            </div>
+                            <div class="challenge-actions">
+                                <button class="btn btn-outline">View Results</button>
+                                <button class="btn btn-primary">Share</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Page -->
+    <section id="statistics" class="page">
+        <div class="container">
+            <div class="section">
+                <div class="section-title">
+                    <h2>Plastic Pollution Statistics</h2>
+                    <p>Understanding the scale of the problem is the first step toward creating change</p>
+                </div>
+                
+                <div class="stats-grid">
+                    <div class="statistic-card">
+                        <i class="fas fa-industry"></i>
+                        <h3>Production Rates</h3>
+                        <p>More than 380 million tons of plastic are produced worldwide each year.</p>
+                        <div class="impact-number">380M+ tons</div>
+                    </div>
+                    
+                    <div class="statistic-card">
+                        <i class="fas fa-water"></i>
+                        <h3>Ocean Pollution</h3>
+                        <p>8 million tons of plastic end up in our oceans every year.</p>
+                        <div class="impact-number">8M tons</div>
+                    </div>
+                    
+                    <div class="statistic-card">
+                        <i class="fas fa-utensils"></i>
+                        <h3>Single-Use Plastics</h3>
+                        <p>50% of all plastic produced is for single-use purposes.</p>
+                        <div class="impact-number">50%</div>
+                    </div>
+                    
+                    <div class="statistic-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>Decomposition Time</h3>
+                        <p>Plastic bottles take about 450 years to decompose in the environment.</p>
+                        <div class="impact-number">450 years</div>
+                    </div>
+                    
+                    <div class="statistic-card">
+                        <i class="fas fa-users"></i>
+                        <h3>Human Consumption</h3>
+                        <p>Humans may be ingesting 5 grams of microplastics per week on average.</p>
+                        <div class="impact-number">5g/week</div>
+                    </div>
+                    
+                    <div class="statistic-card">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <h3>The Power of 1%</h3>
+                        <p>If just 1% of the global population reduced plastic use by 50%, we could eliminate over 1.5 million tons of plastic waste annually.</p>
+                        <div class="impact-number">1.5M tons</div>
+                    </div>
+                </div>
+                
+                <div class="dashboard" style="margin-top: 50px;">
+                    <h2 style="text-align: center; margin-bottom: 30px;">Your Impact Calculator</h2>
+                    <div class="dashboard-stats">
+                        <div class="stat-card">
+                            <div class="value" id="bottlesSaved">24</div>
+                            <div class="label">Plastic Bottles Saved</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="value" id="bagsSaved">18</div>
+                            <div class="label">Plastic Bags Avoided</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="value" id="co2Saved">12.5</div>
+                            <div class="label">CO2 Reduction (kg)</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="value" id="waterSaved">150</div>
+                            <div class="label">Water Saved (liters)</div>
+                        </div>
+                    </div>
+                    <div style="text-align: center; margin-top: 20px;">
+                        <button class="btn btn-primary" id="updateStats">Update My Stats</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Knowledge Page -->
+    <section id="knowledge" class="page">
+        <div class="container">
+            <div class="section">
+                <div class="section-title">
+                    <h2>Knowledge Center</h2>
+                    <p>Learn more about plastic pollution and discover sustainable alternatives</p>
+                </div>
+                
+                <div class="knowledge-grid">
+                    <div class="knowledge-card">
+                        <div class="knowledge-content">
+                            <h3>Understanding Plastic Pollution</h3>
+                            <p>Plastic pollution is the accumulation of plastic objects and particles in the Earth's environment that adversely affects wildlife, wildlife habitat, and humans.</p>
+                            <button class="btn btn-outline">Read More</button>
+                        </div>
+                    </div>
+                    
+                    <div class="knowledge-card">
+                        <div class="knowledge-content">
+                            <h3>Microplastics & Health</h3>
+                            <p>Microplastics have infiltrated our food chain and are now found in human organs. Learn about the potential health impacts.</p>
+                            <button class="btn btn-outline">Read More</button>
+                        </div>
+                    </div>
+                    
+                    <div class="knowledge-card">
+                        <div class="knowledge-content">
+                            <h3>Sustainable Alternatives</h3>
+                            <p>Discover eco-friendly alternatives to common plastic items that are better for the environment and often healthier for you.</p>
+                            <button class="btn btn-outline">Explore Options</button>
+                        </div>
+                    </div>
+                    
+                    <div class="knowledge-card">
+                        <div class="knowledge-content">
+                            <h3>Recycling Myths & Facts</h3>
+                            <p>Not all plastic is recyclable. Learn which types can be recycled and how to properly prepare them for recycling.</p>
+                            <button class="btn btn-outline">Learn More</button>
+                        </div>
+                    </div>
+                    
+                    <div class="knowledge-card">
+                        <div class="knowledge-content">
+                            <h3>Zero-Waste Lifestyle</h3>
+                            <p>Going zero-waste is about more than just reducing plastic. It's a holistic approach to minimizing your environmental footprint.</p>
+                            <button class="btn btn-outline">Get Started</button>
+                        </div>
+                    </div>
+                    
+                    <div class="knowledge-card">
+                        <div class="knowledge-content">
+                            <h3>Policy & Advocacy</h3>
+                            <p>Learn about plastic-related policies around the world and how you can advocate for change in your community.</p>
+                            <button class="btn btn-outline">Take Action</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Page -->
+    <section id="community" class="page">
+        <div class="container">
+            <div class="section">
+                <div class="section-title">
+                    <h2>Community Stories</h2>
+                    <p>Get inspired by others who are making a difference in the fight against plastic pollution</p>
+                </div>
+                
+                <div class="community-grid">
+                    <div class="community-card">
+                        <div class="user-info">
+                            <div class="user-avatar">JS</div>
+                            <div class="user-details">
+                                <h4>Jane Smith</h4>
+                                <p>45 days plastic-free</p>
+                            </div>
+                        </div>
+                        <div class="community-content">
+                            <p>"I started with the 7-day challenge and now I'm 45 days plastic-free! The biggest change was switching to reusable containers and shopping at bulk stores."</p>
+                            <div class="community-stats">
+                                <div class="community-stat">
+                                    <i class="far fa-heart"></i> 24
+                                </div>
+                                <div class="community-stat">
+                                    <i class="far fa-comment"></i> 7
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="community-card">
+                        <div class="user-info">
+                            <div class="user-avatar">MD</div>
+                            <div class="user-details">
+                                <h4>Mike Davis</h4>
+                                <p>30 days plastic-free</p>
+                            </div>
+                        </div>
+                        <div class="community-content">
+                            <p>"The zero-waste kitchen challenge transformed how I shop and cook. I've reduced my food packaging waste by 80% and saved money too!"</p>
+                            <div class="community-stats">
+                                <div class="community-stat">
+                                    <i class="far fa-heart"></i> 31
+                                </div>
+                                <div class="community-stat">
+                                    <i class="far fa-comment"></i> 12
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="community-card">
+                        <div class="user-info">
+                            <div class="user-avatar">SJ</div>
+                            <div class="user-details">
+                                <h4>Sarah Johnson</h4>
+                                <p>60 days plastic-free</p>
+                            </div>
+                        </div>
+                        <div class="community-content">
+                            <p>"I never realized how much plastic I used until I started tracking it. This challenge has made me more mindful of my consumption habits."</p>
+                            <div class="community-stats">
+                                <div class="community-stat">
+                                    <i class="far fa-heart"></i> 42
+                                </div>
+                                <div class="community-stat">
+                                    <i class="far fa-comment"></i> 5
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="dashboard" style="margin-top: 50px;">
+                    <h2 style="text-align: center; margin-bottom: 30px;">Share Your Story</h2>
+                    <div class="form-group">
+                        <textarea class="form-control" rows="5" placeholder="Share your plastic-free journey with the community..."></textarea>
+                    </div>
+                    <div style="text-align: center;">
+                        <button class="btn btn-primary">Post to Community</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>EcoChallenge</h3>
+                    <p>Helping individuals reduce plastic waste through challenges, tracking, and community support.</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#" class="nav-link" data-page="home">Home</a></li>
+                        <li><a href="#" class="nav-link" data-page="challenges">Challenges</a></li>
+                        <li><a href="#" class="nav-link" data-page="statistics">Statistics</a></li>
+                        <li><a href="#" class="nav-link" data-page="knowledge">Knowledge</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Connect With Us</h3>
+                    <ul>
+                        <li><a href="#"><i class="fab fa-facebook"></i> Facebook</a></li>
+                        <li><a href="#"><i class="fab fa-instagram"></i> Instagram</a></li>
+                        <li><a href="#"><i class="fab fa-twitter"></i> Twitter</a></li>
+                        <li><a href="#"><i class="fas fa-envelope"></i> Newsletter</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 EcoChallenge. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Login to Your Account</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="loginEmail">Email Address</label>
+                    <input type="email" id="loginEmail" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" class="form-control" required>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Login</button>
+            </form>
+            <p style="text-align: center; margin-top: 15px;">Don't have an account? <a href="#" id="switchToSignup">Sign up</a></p>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div class="modal" id="signupModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Create Your Account</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <form id="signupForm">
+                <div class="form-group">
+                    <label for="signupName">Full Name</label>
+                    <input type="text" id="signupName" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="signupEmail">Email Address</label>
+                    <input type="email" id="signupEmail" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="signupPassword">Password</label>
+                    <input type="password" id="signupPassword" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="signupConfirmPassword">Confirm Password</label>
+                    <input type="password" id="signupConfirmPassword" class="form-control" required>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Create Account</button>
+            </form>
+            <p style="text-align: center; margin-top: 15px;">Already have an account? <a href="#" id="switchToLogin">Login</a></p>
+        </div>
+    </div>
+
+    <script>
+        // Page Navigation
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetPage = this.getAttribute('data-page');
+                
+                // Update active nav link
+                document.querySelectorAll('.nav-link').forEach(nav => {
+                    nav.classList.remove('active');
+                });
+                this.classList.add('active');
+                
+                // Show target page
+                document.querySelectorAll('.page').forEach(page => {
+                    page.classList.remove('active');
+                });
+                document.getElementById(targetPage).classList.add('active');
+                
+                // Scroll to top
+                window.scrollTo(0, 0);
+            });
+        });
+        
+        // Modal functionality
+        const loginBtn = document.getElementById('loginBtn');
+        const signupBtn = document.getElementById('signupBtn');
+        const joinChallengeBtn = document.getElementById('joinChallengeBtn');
+        const loginModal = document.getElementById('loginModal');
+        const signupModal = document.getElementById('signupModal');
+        const closeModalButtons = document.querySelectorAll('.close-modal');
+        const switchToSignup = document.getElementById('switchToSignup');
+        const switchToLogin = document.getElementById('switchToLogin');
+        
+        // Open modals
+        loginBtn.addEventListener('click', () => {
+            loginModal.style.display = 'flex';
+        });
+        
+        signupBtn.addEventListener('click', () => {
+            signupModal.style.display = 'flex';
+        });
+        
+        joinChallengeBtn.addEventListener('click', () => {
+            signupModal.style.display = 'flex';
+        });
+        
+        // Close modals
+        closeModalButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                loginModal.style.display = 'none';
+                signupModal.style.display = 'none';
+            });
+        });
+        
+        // Switch between login and signup modals
+        switchToSignup.addEventListener('click', (e) => {
+            e.preventDefault();
+            loginModal.style.display = 'none';
+            signupModal.style.display = 'flex';
+        });
+        
+        switchToLogin.addEventListener('click', (e) => {
+            e.preventDefault();
+            signupModal.style.display = 'none';
+            loginModal.style.display = 'flex';
+        });
+        
+        // Close modal when clicking outside
+        window.addEventListener('click', (e) => {
+            if (e.target === loginModal) {
+                loginModal.style.display = 'none';
+            }
+            if (e.target === signupModal) {
+                signupModal.style.display = 'none';
+            }
+        });
+        
+        // Form submissions
+        document.getElementById('loginForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Login functionality would be implemented here');
+            loginModal.style.display = 'none';
+        });
+        
+        document.getElementById('signupForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Signup functionality would be implemented here');
+            signupModal.style.display = 'none';
+        });
+        
+        // Impact Calculator
+        document.getElementById('updateStats').addEventListener('click', () => {
+            // Generate random stats for demonstration
+            document.getElementById('bottlesSaved').textContent = Math.floor(Math.random() * 50) + 10;
+            document.getElementById('bagsSaved').textContent = Math.floor(Math.random() * 40) + 5;
+            document.getElementById('co2Saved').textContent = (Math.random() * 20 + 5).toFixed(1);
+            document.getElementById('waterSaved').textContent = Math.floor(Math.random() * 200) + 50;
+            
+            alert('Your impact stats have been updated!');
+        });
+        
+        // Challenge join buttons
+        document.querySelectorAll('.challenge-card .btn').forEach(button => {
+            button.addEventListener('click', function() {
+                const challengeName = this.closest('.challenge-card').querySelector('h3').textContent;
+                alert(`You've joined the "${challengeName}"! Check your dashboard to track your progress.`);
+            });
+        });
+    </script>
+</body>
+</html>
